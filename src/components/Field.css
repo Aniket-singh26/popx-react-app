@@ -1,0 +1,40 @@
+.field {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.field label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background: var(--card-bg);
+  padding: 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--purple-900);
+  letter-spacing: 0.01em;
+}
+
+.field .req {
+  color: var(--danger);
+  margin-left: 2px;
+}
+
+.field input {
+  width: 100%;
+  padding: 14px 14px;
+  border: 1px solid var(--line-200);
+  border-radius: 8px;
+  font-size: 14px;
+  background: transparent;
+  color: var(--ink-900);
+  font-family: var(--font-body);
+}
+
+.field input::placeholder {
+  color: var(--ink-400);
+}
+
+.field input:focus {
+  border-color: var(--purple-900);
+}
